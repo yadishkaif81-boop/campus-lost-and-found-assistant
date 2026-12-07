@@ -1,0 +1,6 @@
+{
+  "name": "FindIt AI",
+  "description": "Smart Campus Lost & Found Assistant powered by Google Gemini semantic and multimodal matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
